@@ -1,5 +1,7 @@
 # 🏟️ Design Colosseum
 
+[![Design Colosseum results viewer: the 7 designs for the long prompt, each with its blind score](docs/screenshot.png)](https://design-colosseum.vercel.app)
+
 **A blind, controlled experiment: do AI "design skills" actually make AI design better?**
 
 Six design-focused AI skills were put in an arena against each other — and against a
